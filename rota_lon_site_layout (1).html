@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rota LON Transportes</title>
+  <style>
+    :root {
+      --primary: #0b1e35;
+      --accent: #4db8ff;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --radius: 18px;
+    }
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--bg); color: #222; }
+    header { background: var(--primary); color: white; padding: 25px 50px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
+    nav a { color: white; margin-left: 25px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+    nav a:hover { color: var(--accent); }
+    .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero-truck.jpg') center/cover no-repeat; padding: 150px 50px; color: white; text-shadow: 1px 1px 4px #000; }
+    .hero h2 { font-size: 50px; margin: 0 0 10px; }
+    .hero p { font-size: 20px; opacity: 0.9; }
+    .section { padding: 60px 50px; background: var(--bg); }
+    .section h3 { font-size: 30px; margin-bottom: 25px; }
+    .services, .about, .contact { max-width: 1000px; margin: auto; }
+    .service-box { background: var(--card); padding: 25px; margin-bottom: 20px; border-radius: var(--radius); box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-left: 6px solid var(--accent); transition: 0.3s; }
+    .service-box:hover { transform: translateY(-5px); box-shadow: 0 10px 18px rgba(0,0,0,0.12); }
+    .contact p { font-size: 18px; margin-bottom: 12px; }
+    footer { background: var(--primary); color: white; padding: 40px 50px; text-align: center; margin-top: 40px; font-size: 14px; letter-spacing: 0.5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rota LON Transportes</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h2>Transporte Rápido, Seguro e Confiável</h2>
+    <p>Especializados na rota Londrina ⇄ São Paulo</p>
+  </section>
+
+  <section class="section services" id="servicos">
+    <h3>Nossos Serviços</h3>
+    <div class="service-box">
+      <h4>✔ Fretes dedicados</h4>
+      <p>Seu carregamento vai sozinho, sem paradas extras.</p>
+    </div>
+    <div class="service-box">
+      <h4>✔ Coletas e entregas rápidas</h4>
+      <p>Atendemos Londrina, região e todo o eixo SP.</p>
+    </div>
+    <div class="service-box">
+      <h4>✔ Transporte empresarial</h4>
+      <p>Serviço profissional para empresas e com nota fiscal.</p>
+    </div>
+  </section>
+
+  <section class="section about" id="sobre">
+    <h3>Sobre a Rota LON</h3>
+    <p>A Rota LON é uma transportadora independente focada em oferecer um serviço ágil, direto e confiável entre Londrina e São Paulo. Com caminhão truck próprio e atendimento personalizado, garantimos comunicação rápida, segurança e pontualidade em cada entrega.</p>
+  </section>
+
+  <section class="section contact" id="contato">
+    <h3>Contato</h3>
+    <p><strong>📞 Telefone/WhatsApp:</strong> (43) 9 9999-9999</p>
+    <p><strong>📍 Base:</strong> Londrina - PR</p>
+    <p><strong>✉ E-mail:</strong> contato@rotalon.com</p>
+  </section>
+
+  <footer>
+    © 2025 Rota LON Transportes — Londrina ⇄ São Paulo
+  </footer>
+</body>
+</html>
